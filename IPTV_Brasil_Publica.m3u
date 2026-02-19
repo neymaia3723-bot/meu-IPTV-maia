@@ -1,0 +1,64 @@
+#EXTM3U url-tvg="https://epg.best/br/tvguide.xml"
+
+##############
+# CANAIS PÚBLICOS
+##############
+
+#EXTINF:-1 tvg-id="TVBrasil" tvg-name="TV Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/TV_Brasil_logo_2019.png" group-title="Canais Públicos",TV Brasil
+https://streaming.cdn.ebc.com.br/tvbrasil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVSenado" tvg-name="TV Senado" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/TV_Senado_logo.png" group-title="Canais Públicos",TV Senado
+https://streaming.senado.gov.br/hls/live.m3u8
+
+#EXTINF:-1 tvg-id="TVCamara" tvg-name="TV Câmara" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f7/TV_C%C3%A2mara_logo.png" group-title="Canais Públicos",TV Câmara
+https://streaming.camara.leg.br/tv1/manifest.m3u8
+
+#EXTINF:-1 tvg-id="TVJustica" tvg-name="TV Justiça" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/TV_Justi%C3%A7a_logo_2020.png" group-title="Canais Públicos",TV Justiça
+https://tvjustica.streaming.cdn.ebc.com.br/tvjustica/playlist.m3u8
+
+
+##############
+# EDUCAÇÃO
+##############
+
+#EXTINF:-1 tvg-id="TVEscola" tvg-name="TV Escola" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/TV_Escola_logo_2019.png" group-title="Educação",TV Escola
+https://video-rvd.itv.br/tvescola/live.m3u8
+
+#EXTINF:-1 tvg-id="TVUFSC" tvg-name="TV UFSC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/TV_UFSC_logo.png" group-title="Educação",TV UFSC
+https://tv.ufsc.br/stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVURecife" tvg-name="TV Universitária Recife" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/69/TVU_Recife_logo.png" group-title="Educação",TV Universitária Recife
+https://tvur.unicape.ufpe.br/hls/live.m3u8
+
+
+##############
+# REGIONAIS
+##############
+
+#EXTINF:-1 tvg-id="RedeMinas" tvg-name="Rede Minas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/Rede_Minas_logo.png" group-title="Regionais",Rede Minas
+https://streaming.rede.minas.br/live/rminas.m3u8
+
+#EXTINF:-1 tvg-id="TVE MS" tvg-name="TV Educativa MS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f9/TVE_MS_logo.png" group-title="Regionais",TV Educativa MS
+https://srv3.zcast.com.br/tve/tve/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVAcre" tvg-name="TV Acre" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/55/TV_Acre_logo.png" group-title="Regionais",TV Acre
+https://streaming.ebc.com.br/tvacre/playlist.m3u8
+
+
+##############
+# NOTÍCIAS
+##############
+
+#EXTINF:-1 tvg-id="AgenciaBrasil" tvg-name="Agência Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4d/Ag%C3%AAncia_Brasil_logo.png" group-title="Notícias",Agência Brasil
+https://agenciabrasil.ebc.com.br/stream/playlist.m3u8
+
+
+##############
+# RÁDIOS
+##############
+
+#EXTINF:-1 tvg-id="RadioNacional" tvg-name="Rádio Nacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/Radio_Nacional_Brasil_logo.png" group-title="Rádios",Rádio Nacional FM
+https://streaming.ebc.com.br/radionacionalfm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RadioMEC" tvg-name="Rádio MEC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f3/R%C3%A1dio_MEC_logo.png" group-title="Rádios",Rádio MEC FM
+https://streaming.ebc.com.br/radiomecfm/playlist.m3u8
